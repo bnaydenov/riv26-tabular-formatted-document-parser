@@ -211,7 +211,7 @@ Resources:
     Type: AWS::Serverless::Function
     Properties:
       PackageType: Image
-      MemorySize: 768
+      MemorySize: 1536
       Timeout: 300
       AutoPublishAlias: live
       Policies:
